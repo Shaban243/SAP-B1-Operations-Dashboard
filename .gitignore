@@ -1,0 +1,21 @@
+# Dependencies and builds
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Runtime data (email recipients and send history)
+Backend/data/
+
+# Backups, logs, OS files
+*.bak
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "module": "commonjs", "declaration": true, "removeComments": true,
+    "emitDecoratorMetadata": true, "experimentalDecorators": true,
+    "allowSyntheticDefaultImports": true, "esModuleInterop": true, "target": "ES2022",
+    "sourceMap": true, "outDir": "./dist",
+    "incremental": false, "skipLibCheck": true, "strict": true,
+    "strictPropertyInitialization": false, "noImplicitAny": true,
+    "types": ["jest", "node"]
+  },
+  "exclude": ["node_modules", "dist"]
+}

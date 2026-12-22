@@ -1,0 +1,17 @@
+services:
+  sap-b1-dashboard:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    # Optional: without a .env file the container starts with sample data.
+    env_file:
+      - path: .env
+        required: false
+    ports:
+      - "127.0.0.1:3000:3000"
+    restart: unless-stopped
+    # Mount the company-approved CA bundle into the container and configure
+    # NODE_EXTRA_CA_CERTS=/run/secrets/company-ca.pem in the deployment platform.
+    read_only: true
+    tmpfs:
+      - /tmp
